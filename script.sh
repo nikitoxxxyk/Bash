@@ -25,6 +25,6 @@ for i in {1..5}; do
 done
 
 COUNT=1
-while [ "$COUNT" -le 5 ]; do
+while [ "$COUNT" -le 4 ]; do
 	echo "Счетчик: $COUNT"
 	
